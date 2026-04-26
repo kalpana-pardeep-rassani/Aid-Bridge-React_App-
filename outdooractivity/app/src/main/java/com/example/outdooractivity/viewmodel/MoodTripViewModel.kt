@@ -15,7 +15,9 @@ import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFact
 
 class MoodTripViewModel : ViewModel() {
 
-    private val weatherApiKey = "" // In production, use BuildConfig or Secrets
+    // Do not commit API keys to source control.
+    // Configure these values locally using BuildConfig, local.properties, or a secure secret manager.
+    private val weatherApiKey = ""
     private val groqApiKey = ""
 
     private val json = Json { ignoreUnknownKeys = true }
