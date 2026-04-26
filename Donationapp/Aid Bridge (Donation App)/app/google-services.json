@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609386092825",
+    "project_id": "aid-bridge-63c01",
+    "storage_bucket": "aid-bridge-63c01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609386092825:android:d42e9e63c62b6e5bc48d88",
+        "android_client_info": {
+          "package_name": "donationapp.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6T4KECE6XMsA8VCSIirB6nO3HOppyPhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

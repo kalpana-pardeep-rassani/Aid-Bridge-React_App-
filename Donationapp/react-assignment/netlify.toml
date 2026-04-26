@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[dev]
+  framework = "create-react-app"
+  command = "npm run dev"
+  port = 5173
+
+[build.environment]
+  NODE_VERSION = "18"
